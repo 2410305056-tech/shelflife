@@ -1,0 +1,42 @@
+[
+  {
+    "id": "item-101",
+    "name": "Organic Whole Milk",
+    "category": "Dairy",
+    "quantity": "1 Half-Gallon",
+    "expiryDate": "2026-12-02",
+    "createdAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "item-102",
+    "name": "Baby Spinach",
+    "category": "Produce",
+    "quantity": "1 Bag (140g)",
+    "expiryDate": "2026-12-05",
+    "createdAt": "2026-11-29T14:30:00.000Z"
+  },
+  {
+    "id": "item-103",
+    "name": "Free-Range Chicken Breast",
+    "category": "Meat & Protein",
+    "quantity": "500g",
+    "expiryDate": "2026-12-07",
+    "createdAt": "2026-12-01T11:15:00.000Z"
+  },
+  {
+    "id": "item-104",
+    "name": "Artisan Sourdough Boule",
+    "category": "Bakery",
+    "quantity": "1 Loaf",
+    "expiryDate": "2026-12-10",
+    "createdAt": "2026-12-02T17:45:00.000Z"
+  },
+  {
+    "id": "item-105",
+    "name": "Cold Brew Coffee Concentrate",
+    "category": "Beverages",
+    "quantity": "1 Bottle (946ml)",
+    "expiryDate": "2026-12-28",
+    "createdAt": "2026-12-03T08:20:00.000Z"
+  }
+]
