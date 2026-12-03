@@ -2,6 +2,11 @@
 
 ShelfLife is a full-stack pantry management and food expiration tracking web application built to help households reduce food waste by surfacing items that are expired or expiring soon.
 
+## Live Deployments
+
+- **Live Frontend (Vercel):** [https://shelflife-indol.vercel.app](https://shelflife-indol.vercel.app)
+- **Live Backend (Render):** [https://shelflife-b5c5.onrender.com](https://shelflife-b5c5.onrender.com)
+
 ## Features
 
 - **Automatic Expiry Countdown**: Computes remaining days based on the user's local calendar date.
